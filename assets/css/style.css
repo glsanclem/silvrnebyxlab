@@ -67,15 +67,42 @@ body {
  margin-bottom: 1.1rem;
 }
 
-/* ------------------- FOOTER STYLING ---------------------- */ 
+/* ------------------- FOOTER STYLING ---------------------- */
 
-footer, .site-footer { 
- background-color: #000000; 
- color: #ffffff; 
- padding: 1.15rem 1rem; /* Decreased from 1.25rem to 1.15rem */
- padding-left: 5rem;  /* <-- added, pushes text in from the edge */
- font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif; 
-} 
+footer,
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 1.15rem 5rem;
+  box-sizing: border-box;
+  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.footer-left {
+  text-align: left;
+}
+
+.footer-right {
+  margin-left: auto;
+  text-align: right;
+}
+
+.footer-right a,
+.footer-right a:visited {
+  color: #39ff14;
+  text-decoration: none;
+}
+
+.footer-right a:hover,
+.footer-right a:focus {
+  color: #b026ff;
+  text-decoration: underline;
+}
 
 /* ------------------- CONTENT SPACING -------------------- */ 
 
